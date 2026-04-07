@@ -21,6 +21,7 @@ def main():
                 return
         screen.fill("Black")
         player.draw(screen)
+        player.update(dt)
         pygame.display.flip()
 
 if __name__ == "__main__":
